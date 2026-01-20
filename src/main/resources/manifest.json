@@ -1,0 +1,16 @@
+{
+  "Group": "fr.noahlh",
+  "Name": "BasePlugin",
+  "Version": "1.0.0",
+  "Main": "fr.noahlh.Main",
+  "permissions": {
+    "myplugin.admin": {
+      "description": "Full admin access",
+      "default": "op"
+    },
+    "myplugin.use": {
+      "description": "Basic usage permission",
+      "default": true
+    }
+  }
+}
